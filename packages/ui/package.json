@@ -17,23 +17,23 @@
     "test": "vitest run --passWithNoTests"
   },
   "dependencies": {
-    "@fontsource-variable/noto-sans-arabic": "5.3.0",
-    "@fontsource-variable/noto-sans-bengali": "5.3.0",
-    "@fontsource-variable/noto-sans-devanagari": "5.3.0",
-    "@fontsource-variable/overpass": "5.3.0",
+    "@fontsource-variable/noto-sans-arabic": "5.3.1",
+    "@fontsource-variable/noto-sans-bengali": "5.3.1",
+    "@fontsource-variable/noto-sans-devanagari": "5.3.2",
+    "@fontsource-variable/overpass": "5.3.1",
     "@phosphor-icons/react": "2.1.10",
     "@waypoint/tokens": "workspace:*",
     "clsx": "2.1.1",
-    "react-aria-components": "1.21.1"
+    "react-aria-components": "1.23.0"
   },
   "peerDependencies": {
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   }
 }
